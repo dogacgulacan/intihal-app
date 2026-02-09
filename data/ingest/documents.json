@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Similarity Basics",
+    "author": "Edsger Dijkstra",
+    "content": "Content for JSON ingest to test batch pipeline.",
+    "sourceType": "journal",
+    "createdAt": "2024-02-12T08:00:00Z"
+  },
+  {
+    "title": "Plagiarism Signals",
+    "author": "Barbara Liskov",
+    "content": "Signals and metrics for matching in text analysis.",
+    "sourceType": "conference",
+    "createdAt": "2024-02-13T14:45:00Z"
+  }
+]
